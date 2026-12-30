@@ -1,0 +1,33 @@
+{
+ "repo": "10000-the-nature-conservancy-apis-for-agents-by-agentpopulation",
+ "title": "The Nature Conservancy (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 10493,
+ "unique_urls": 10493,
+ "services": 1,
+ "formats": {
+  "json": 10474,
+  "geojson": 19
+ },
+ "categories": {
+  "Government & Open Data": 10493
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `The Nature Conservancy (ArcGIS Online)` (https://services.arcgis.com/F7DSX1DSNSiWmOqh); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/The_Nature_Conservancy_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 10493
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
